@@ -1,0 +1,6 @@
+{
+  "name": "Space Shooting Game",
+  "description": "戦闘機を操縦し、敵の猛攻を避けながら華麗に撃墜する、爽快感抜群の縦スクロール・スペースシューティングゲーム。Web Audio APIによる本格音響、多彩な武器パワーアップ、巨大なボス戦を搭載。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
